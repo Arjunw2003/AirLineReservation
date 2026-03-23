@@ -1,0 +1,189 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Login",
+            "request": "launch",
+            "mainClass": "Login",
+            "projectName": "AJP PROJECT_7cc1e42d"
+        },
+        {
+            "type": "java",
+            "name": "AirMenu",
+            "request": "launch",
+            "mainClass": "AirMenu",
+            "projectName": "AJP PROJECT_7b3ad138"
+        },
+        {
+            "type": "java",
+            "name": "Launch AirMenu",
+            "request": "launch",
+            "mainClass": "AirMenu",
+            "projectName": "AJP PROJECT_6eee9a4a"
+        },
+        {
+            "type": "java",
+            "name": "Launch MyFrame",
+            "request": "launch",
+            "mainClass": "MyFrame",
+            "projectName": "AJP PROJECT_6eee9a4a"
+        },
+        {
+            "type": "java",
+            "name": "Launch passenger",
+            "request": "launch",
+            "mainClass": "passenger",
+            "projectName": "AJP PROJECT_6eee9a4a"
+        },
+        {
+            "type": "java",
+            "name": "Launch LoginMain",
+            "request": "launch",
+            "mainClass": "LoginMain",
+            "projectName": "PRO_f93fc3b9"
+        },
+        {
+            "type": "java",
+            "name": "Launch MyFrame",
+            "request": "launch",
+            "mainClass": "MyFrame",
+            "projectName": "PRO_f93fc3b9"
+        },
+        {
+            "type": "java",
+            "name": "Launch Login",
+            "request": "launch",
+            "mainClass": "Login",
+            "projectName": "PRO_f93fc3b9"
+        },
+        {
+            "type": "java",
+            "name": "Launch Flight",
+            "request": "launch",
+            "mainClass": "Flight",
+            "projectName": "PRO_f93fc3b9"
+        },
+        {
+            "type": "java",
+            "name": "Launch AirMenu",
+            "request": "launch",
+            "mainClass": "AirMenu",
+            "projectName": "PRO_f93fc3b9"
+        },
+        {
+            "type": "java",
+            "name": "Launch passenger",
+            "request": "launch",
+            "mainClass": "passenger",
+            "projectName": "PRO_f93fc3b9"
+        },
+        {
+            "type": "java",
+            "name": "Launch MyFrame",
+            "request": "launch",
+            "mainClass": "MyFrame",
+            "projectName": "PRO_7e94052c"
+        },
+        {
+            "type": "java",
+            "name": "Launch passenger",
+            "request": "launch",
+            "mainClass": "passenger",
+            "projectName": "PRO_7e94052c"
+        },
+        {
+            "type": "java",
+            "name": "Launch passenger",
+            "request": "launch",
+            "mainClass": "passenger",
+            "projectName": "PRO_a139871d"
+        },
+        {
+            "type": "java",
+            "name": "Launch MyFrame",
+            "request": "launch",
+            "mainClass": "MyFrame",
+            "projectName": "PRO_a139871d"
+        },
+        {
+            "type": "java",
+            "name": "Launch Login",
+            "request": "launch",
+            "mainClass": "Login",
+            "projectName": "PRO_a139871d"
+        },
+        {
+            "type": "java",
+            "name": "Launch Flight",
+            "request": "launch",
+            "mainClass": "Flight",
+            "projectName": "PRO_a139871d"
+        },
+        {
+            "type": "java",
+            "name": "Launch AirMenu",
+            "request": "launch",
+            "mainClass": "AirMenu",
+            "projectName": "PRO_a139871d"
+        },
+        {
+            "type": "java",
+            "name": "Launch passenger",
+            "request": "launch",
+            "mainClass": "passenger",
+            "projectName": "PRO_77517174"
+        },
+        {
+            "type": "java",
+            "name": "Launch passsenger",
+            "request": "launch",
+            "mainClass": "passsenger",
+            "projectName": "PRO_77517174"
+        },
+        {
+            "type": "java",
+            "name": "Launch Flight",
+            "request": "launch",
+            "mainClass": "Flight",
+            "projectName": "PRO_77517174"
+        },
+        {
+            "type": "java",
+            "name": "Launch Login",
+            "request": "launch",
+            "mainClass": "Login",
+            "projectName": "PRO_77517174"
+        },
+        {
+            "type": "java",
+            "name": "Launch AirMenu",
+            "request": "launch",
+            "mainClass": "AirMenu",
+            "projectName": "PRO_77517174"
+        },
+        {
+            "type": "java",
+            "name": "Launch Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Launch MyFrame",
+            "request": "launch",
+            "mainClass": "MyFrame",
+            "projectName": "PRO_77517174"
+        },
+        {
+            "type": "java",
+            "name": "Launch TicketGenerate",
+            "request": "launch",
+            "mainClass": "TicketGenerate",
+            "projectName": "PRO_77517174"
+        }
+    ]
+}
